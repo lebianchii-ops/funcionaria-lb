@@ -1,3 +1,5 @@
+> 🚨 **SKU nunca aparece sozinho:** todo `LB…` sempre com o NOME do produto ao lado (`LB00566A — Kit 8 Copos Team Bride Rose Gold`) — em resposta, tabela, erro de script, painel. Ela não decora SKU. Regra Nº 1 item 0 do CLAUDE.md global.
+
 # Funcionaria-lb — Painel de tarefas, avisos e produtos
 
 App Streamlit (Community Cloud) para a funcionária da LB Collection. Sem UP Seller/ML direto — é organização de tarefas, comunicação e, desde 03/08/2026, cadastro/correção de produtos (aba 🧾 Produtos) sem precisar de conta do Windows nem OneDrive.
