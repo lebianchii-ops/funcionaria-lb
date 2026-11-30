@@ -24371,11 +24371,11 @@
       "ncm": "95051000",
       "cst": "",
       "origem": "2",
-      "ean": "7908590305051",
+      "ean": "7891234782069",
       "mlb": "MLB5633110789",
       "status_ml": "✅ No ML",
       "peso_fake": false,
-      "ean_fake": true,
+      "ean_fake": false,
       "custo_fake": false
     },
     {
