@@ -1173,7 +1173,7 @@
       "origem": "2",
       "ean": "789888903053",
       "mlb": "MLB3537618765",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -11773,7 +11773,7 @@
       "origem": "2",
       "ean": "",
       "mlb": "MLB4404903527",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -11798,7 +11798,7 @@
       "origem": "2",
       "ean": "7891234712004",
       "mlb": "MLB4404903527",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -11823,7 +11823,7 @@
       "origem": "2",
       "ean": "7891234712004",
       "mlb": "MLB4404903527",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -11848,7 +11848,7 @@
       "origem": "2",
       "ean": "7891234712004",
       "mlb": "MLB4404903527",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -17198,7 +17198,7 @@
       "origem": "2",
       "ean": "7891234712165",
       "mlb": "MLB4738205945",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -17248,7 +17248,7 @@
       "origem": "2",
       "ean": "7891234712165",
       "mlb": "MLB4738208655",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -20748,7 +20748,7 @@
       "origem": "2",
       "ean": "7891675324453",
       "mlb": "MLB5107843485",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -22173,7 +22173,7 @@
       "origem": "2",
       "ean": "7902038770036",
       "mlb": "MLB5174923551",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -22223,7 +22223,7 @@
       "origem": "2",
       "ean": "7902038770036",
       "mlb": "MLB5174923777",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -23584,7 +23584,7 @@
       "novo": false,
       "editado_funcionaria": false,
       "erro": "",
-      "titulo": "Vela Led Natalina Lamparina Enfeite Decoração Natal",
+      "titulo": "Vela Led Natalina Lamparina Enfeite Decoração Natal Multicolorido",
       "variacao": "1 Unidade",
       "tipo": "Filho",
       "estoque": null,
@@ -24359,7 +24359,7 @@
       "novo": false,
       "editado_funcionaria": false,
       "erro": "",
-      "titulo": "Pisca Pisca Árvore de Natal",
+      "titulo": "Pisca Pisca Natal 50m Micro Led Colorido Controle 8 Modos Multicolor 127/220v",
       "variacao": "",
       "tipo": "Pai",
       "estoque": 25,
@@ -24923,7 +24923,7 @@
       "origem": "2",
       "ean": "7894674107270",
       "mlb": "MLB8054690650",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -24948,7 +24948,7 @@
       "origem": "2",
       "ean": "7908691602240",
       "mlb": "MLB5612233371",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -24973,7 +24973,7 @@
       "origem": "2",
       "ean": "7900245548240",
       "mlb": "MLB8054690896",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -24998,7 +24998,7 @@
       "origem": "2",
       "ean": "7903829921392",
       "mlb": "MLB8054672080",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -25548,7 +25548,7 @@
       "origem": "2",
       "ean": "7895230676162",
       "mlb": "MLB5535346079",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -26484,7 +26484,7 @@
       "novo": false,
       "editado_funcionaria": false,
       "erro": "",
-      "titulo": "Fantasia Pet Árvore De Natal Capa Para Cachorro Gato Capuz",
+      "titulo": "Fantasia Pet Árvore De Natal Capa Para Cachorro Gato Capuz Vermelho",
       "variacao": "GG",
       "tipo": "Filho",
       "estoque": 2,
@@ -26498,7 +26498,7 @@
       "origem": "2",
       "ean": "7901062255762",
       "mlb": "MLB5605943795",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -26798,7 +26798,7 @@
       "origem": "2",
       "ean": "7904159693225",
       "mlb": "MLB8070030636",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
