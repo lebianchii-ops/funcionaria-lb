@@ -26534,7 +26534,7 @@
       "novo": false,
       "editado_funcionaria": false,
       "erro": "",
-      "titulo": "Boia Flamingo Infantil 70x55 cm",
+      "titulo": "Boia Flamingo Infantil Piscina Inflável Rosa Com Assento",
       "variacao": "",
       "tipo": "Pai",
       "estoque": 5,
@@ -26547,10 +26547,10 @@
       "cst": "",
       "origem": "2",
       "ean": "7907165663046",
-      "mlb": "—",
-      "status_ml": "🔴 Falta criar",
+      "mlb": "MLB8094350346",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
-      "ean_fake": true,
+      "ean_fake": false,
       "custo_fake": false
     },
     {
