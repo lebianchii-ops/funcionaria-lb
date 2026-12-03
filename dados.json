@@ -26450,7 +26450,7 @@
       "mlb": "MLB5648902039",
       "status_ml": "⏸ Pausado",
       "peso_fake": false,
-      "ean_fake": true,
+      "ean_fake": false,
       "custo_fake": false
     },
     {
@@ -26475,7 +26475,7 @@
       "mlb": "MLB5648889595",
       "status_ml": "⏸ Pausado",
       "peso_fake": false,
-      "ean_fake": true,
+      "ean_fake": false,
       "custo_fake": false
     },
     {
