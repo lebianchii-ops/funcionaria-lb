@@ -1198,7 +1198,7 @@
       "origem": "2",
       "ean": "789888903053",
       "mlb": "MLB3537618765",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -1223,7 +1223,7 @@
       "origem": "2",
       "ean": "7895250758916",
       "mlb": "MLB8083697184",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -17423,7 +17423,7 @@
       "origem": "2",
       "ean": "7891234712783",
       "mlb": "MLB4887792833",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -17598,7 +17598,7 @@
       "origem": "2",
       "ean": "9001462837167",
       "mlb": "MLB7018825416",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -17623,7 +17623,7 @@
       "origem": "2",
       "ean": "9001462837167",
       "mlb": "MLB7018724606",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -20873,7 +20873,7 @@
       "origem": "2",
       "ean": "7898403064995",
       "mlb": "MLB5151118543",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -26673,7 +26673,7 @@
       "origem": "2",
       "ean": "7904430383265",
       "mlb": "MLB5646904277",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -26698,7 +26698,7 @@
       "origem": "2",
       "ean": "7899929121025",
       "mlb": "MLB8093872684",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -26998,7 +26998,7 @@
       "origem": "2",
       "ean": "7901377225634",
       "mlb": "MLB8095888616",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": true,
       "ean_fake": false,
       "custo_fake": false
@@ -27023,7 +27023,7 @@
       "origem": "2",
       "ean": "7898806671493",
       "mlb": "MLB8095913246",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": true,
       "ean_fake": false,
       "custo_fake": false
@@ -27048,7 +27048,7 @@
       "origem": "2",
       "ean": "7906699135845",
       "mlb": "MLB8095888794",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": true,
       "ean_fake": false,
       "custo_fake": false
@@ -27073,7 +27073,7 @@
       "origem": "2",
       "ean": "7894037119261",
       "mlb": "MLB8095913440",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": true,
       "ean_fake": false,
       "custo_fake": false
