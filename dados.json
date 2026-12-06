@@ -27234,7 +27234,7 @@
       "novo": false,
       "editado_funcionaria": false,
       "erro": "",
-      "titulo": "Kit  Fantasia Sininho Fada Saia Peruca Asa Verde Completo",
+      "titulo": "Kit Fantasia Fada Saia Asa E Peruca Loira Verde Completo",
       "variacao": "",
       "tipo": "Pai",
       "estoque": null,
@@ -27247,10 +27247,10 @@
       "cst": "",
       "origem": "2",
       "ean": "7894629374054",
-      "mlb": "—",
-      "status_ml": "🔴 Falta criar",
+      "mlb": "MLB8110990592",
+      "status_ml": "✅ No ML",
       "peso_fake": true,
-      "ean_fake": true,
+      "ean_fake": false,
       "custo_fake": false
     },
     {
