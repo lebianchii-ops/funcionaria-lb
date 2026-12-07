@@ -593,8 +593,8 @@
       "data": null,
       "tipo": "tarefa",
       "prioridade": "Alta",
-      "feita": false,
-      "feita_em": null,
+      "feita": true,
+      "feita_em": "07/12/26 17:51",
       "criado_em": "2026-10-01T12:43:00.447674",
       "obs_conclusao": ""
     },
