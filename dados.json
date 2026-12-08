@@ -1523,7 +1523,7 @@
       "origem": "2",
       "ean": "7907968502566",
       "mlb": "MLB3519172435",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -16473,7 +16473,7 @@
       "origem": "2",
       "ean": "7908478010824",
       "mlb": "MLB4647604143",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -17048,7 +17048,7 @@
       "origem": "2",
       "ean": "7897118323205",
       "mlb": "MLB4741532693",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -17498,7 +17498,7 @@
       "origem": "2",
       "ean": "7905835814590",
       "mlb": "MLB4999853331",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -17548,7 +17548,7 @@
       "origem": "2",
       "ean": "7905835814590",
       "mlb": "MLB7337930786",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -20273,7 +20273,7 @@
       "origem": "2",
       "ean": "7894118211990",
       "mlb": "MLB5107422345",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -20348,7 +20348,7 @@
       "origem": "2",
       "ean": "7902040648163",
       "mlb": "MLB7500768430",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -20448,7 +20448,7 @@
       "origem": "2",
       "ean": "7893210043607",
       "mlb": "MLB5184537331",
-      "status_ml": "⏸ Pausado",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -23498,7 +23498,7 @@
       "origem": "2",
       "ean": "7902467503304",
       "mlb": "MLB7759649994",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
