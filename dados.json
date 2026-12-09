@@ -24973,7 +24973,7 @@
       "origem": "2",
       "ean": "7908691602240",
       "mlb": "MLB5612233371",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -26759,7 +26759,7 @@
       "novo": false,
       "editado_funcionaria": false,
       "erro": "",
-      "titulo": "Prancha Bodyboard Infantil Inflável Surf Praia Piscina Visor Azul",
+      "titulo": "Prancha Bodyboard Infantil Inflável Boia Praia Piscina Visor Azul",
       "variacao": "Azul",
       "tipo": "Filho",
       "estoque": 4,
