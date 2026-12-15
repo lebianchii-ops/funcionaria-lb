@@ -20898,7 +20898,7 @@
       "origem": "2",
       "ean": "7898403064995",
       "mlb": "MLB5151118691",
-      "status_ml": "✅ No ML",
+      "status_ml": "⏸ Pausado",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -26398,7 +26398,7 @@
       "origem": "2",
       "ean": "7901151436973",
       "mlb": "MLB8095676122",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -26423,7 +26423,7 @@
       "origem": "2",
       "ean": "7900627334553",
       "mlb": "MLB5648902039",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
@@ -26448,7 +26448,7 @@
       "origem": "2",
       "ean": "7900677207975",
       "mlb": "MLB5648889595",
-      "status_ml": "🔍 Em revisão",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
       "ean_fake": false,
       "custo_fake": false
