@@ -7875,7 +7875,7 @@
       "mlb": "MLB5716927687",
       "status_ml": "✅ No ML",
       "peso_fake": false,
-      "ean_fake": true,
+      "ean_fake": false,
       "custo_fake": false
     },
     {
