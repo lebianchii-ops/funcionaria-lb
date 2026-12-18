@@ -27309,7 +27309,7 @@
       "novo": false,
       "editado_funcionaria": false,
       "erro": "",
-      "titulo": "Kit Brinquedo De Banho E Piscina Patinho E Golfinho Que Nada",
+      "titulo": "Kit Brinquedos De Banho E Piscina Pato Golfinho De Corda",
       "variacao": "",
       "tipo": "Pai",
       "estoque": null,
@@ -27322,10 +27322,10 @@
       "cst": "",
       "origem": "2",
       "ean": "7906331719105",
-      "mlb": "—",
-      "status_ml": "🔴 Falta criar",
+      "mlb": "MLB5733020937",
+      "status_ml": "✅ No ML",
       "peso_fake": false,
-      "ean_fake": true,
+      "ean_fake": false,
       "custo_fake": false
     },
     {
