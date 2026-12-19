@@ -727,19 +727,6 @@
       "feita_em": "26/10/26 15:52",
       "criado_em": "2026-10-19T13:16:23.301474",
       "obs_conclusao": ""
-    },
-    {
-      "id": "b5eed15a-a317-4d56-8ced-8c7b2be51ea1",
-      "titulo": "Arrumar painel X",
-      "categoria": "—",
-      "descricao": "",
-      "data": null,
-      "tipo": "tarefa",
-      "prioridade": "Alta",
-      "feita": false,
-      "feita_em": null,
-      "criado_em": "2026-12-19T18:36:49.626698",
-      "wa_id": "3EB04A26DBF80415971D35"
     }
   ],
   "avisos": [
