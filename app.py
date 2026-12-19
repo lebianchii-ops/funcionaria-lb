@@ -9,7 +9,11 @@ from datetime import datetime, date, timedelta
 import uuid
 import calendar
 
-st.set_page_config(page_title="LB Collection — Painel", page_icon="👜", layout="wide")
+from pathlib import Path
+from PIL import Image
+# Mesmo desenho do icone do atalho "Painel Funcionária" (Bruna, 19/12/2026)
+_ICONE = Path(__file__).parent / "icone_painel_funcionaria.png"
+st.set_page_config(page_title="LB Collection — Painel", page_icon=Image.open(_ICONE) if _ICONE.exists() else "👧", layout="wide")
 
 st.markdown("""
 <style>
