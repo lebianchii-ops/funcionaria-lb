@@ -727,19 +727,6 @@
       "feita_em": "26/10/26 15:52",
       "criado_em": "2026-10-19T13:16:23.301474",
       "obs_conclusao": ""
-    },
-    {
-      "id": "481c4d19-f1bb-475f-967f-bd0b9b86bc01",
-      "titulo": "TESTE Claude pode apagar",
-      "categoria": "—",
-      "descricao": "",
-      "data": null,
-      "tipo": "tarefa",
-      "prioridade": "Alta",
-      "feita": false,
-      "feita_em": null,
-      "criado_em": "2026-12-19T15:53:22.809539",
-      "wa_id": "TESTE_CLAUDE_B2"
     }
   ],
   "avisos": [
