@@ -18932,7 +18932,7 @@
       "id": "LB00570",
       "sku": "LB00570",
       "novo": false,
-      "editado_funcionaria": true,
+      "editado_funcionaria": false,
       "erro": "",
       "titulo": "Apontador e Branquinho Bichinhos",
       "variacao": "",
@@ -18950,7 +18950,7 @@
       "mlb": "",
       "status_ml": "",
       "peso_fake": true,
-      "ean_fake": true,
+      "ean_fake": false,
       "custo_fake": true
     },
     {
@@ -25809,7 +25809,7 @@
       "novo": false,
       "editado_funcionaria": false,
       "erro": "",
-      "titulo": "Kit 8 Copos Descartável Team Bride Prata Festa Noiva Branco Branco",
+      "titulo": "Kit 8 Copos Descartável Team Bride Prata Festa Noiva Branco",
       "variacao": "",
       "tipo": "Pai",
       "estoque": null,
