@@ -206,7 +206,7 @@ def salvar_dados(data, tentativas=4):
             sha_atual = st.session_state.get("sha")
 
         content = base64.b64encode(
-            json.dumps(data, ensure_ascii=False, indent=2).encode()
+            json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()  # compacto: envio ~32% menor (19/12/2026)
         ).decode()
         payload = {
             "message": f"update {datetime.now().strftime('%d/%m %H:%M')}",
