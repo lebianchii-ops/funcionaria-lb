@@ -200,6 +200,8 @@ def salvar_dados(data, tentativas=4):
                 try:
                     remoto = _conteudo_dados(headers, url, r_get.json())
                     data["produtos"] = remoto.get("produtos", data.get("produtos", []))
+                    if remoto.get("produtos_atualizado_em"):
+                        data["produtos_atualizado_em"] = remoto["produtos_atualizado_em"]
                 except Exception:
                     pass
         else:
@@ -1281,6 +1283,21 @@ with tab_prod:
 
     st.divider()
 
+    # Aba aberta há horas continua mostrando o que carregou quando abriu — daí o botão aqui na
+    # própria Base e o horário da última atualização (30/12/2026: "acho que não está atualizando").
+    cat1, cat2 = st.columns([2, 5])
+    if cat1.button("🔄 Atualizar a lista", use_container_width=True, key="atualizar_base",
+                   help="Busca a versão mais nova. O que foi digitado e não foi salvo é descartado."):
+        for _k in list(st.session_state.keys()):
+            if re.match(r"(pt|pv|pc|pp|pcp|pl|pa|pncm|pcst|por|pe|pes)_LB\d", str(_k)):
+                del st.session_state[_k]
+        st.session_state["dados"] = None
+        st.rerun()
+    _quando = dados.get("produtos_atualizado_em") or ""
+    if _quando:
+        cat2.markdown(f"<div style='padding-top:0.45rem'>Lista atualizada em <b>{_quando[8:10]}/{_quando[5:7]} "
+                      f"às {_quando[11:16]}</b> · mais novos primeiro</div>", unsafe_allow_html=True)
+
     col_busca, col_toggle, col_toggle2, col_toggle3 = st.columns([3, 2, 2, 2])
     with col_busca:
         busca_prod = st.text_input("🔍 Buscar por código (SKU) ou nome do produto", key="busca_produto")
@@ -1328,7 +1345,13 @@ with tab_prod:
         existentes = [p for p in existentes
                       if alvo in chave_alfabetica(p.get("sku", "")) or alvo in chave_alfabetica(p.get("titulo", ""))]
 
-    existentes = sorted(existentes, key=lambda x: chave_alfabetica(x.get("titulo", "")))
+    # Do mais novo para o mais antigo (pedido da Bruna, 30/12/2026), pela DATA em que o produto
+    # entrou na BASE (`entrou_em`, vem da sincronização), nunca pelo número do SKU. Quem não tem
+    # data (anterior a 05/09/2026) vai para o fim, do código maior para o menor. Variações da
+    # mesma família ficam juntas, em ordem A, B, C (a 2ª ordenação é estável).
+    existentes = sorted(existentes, key=lambda x: x.get("sku", ""))
+    existentes.sort(key=lambda x: (x.get("entrou_em") or "", x["sku"].startswith("LB"), x["sku"][:7]),
+                    reverse=True)
 
     _rotulo_filtro = []
     if so_faltando:
@@ -1457,8 +1480,15 @@ with tab_prod:
                         unsafe_allow_html=True)
                     w["titulo"] = c_titulo.text_input("Título", value=p.get("titulo", ""),
                                                        key=f"pt_{sku}", label_visibility="collapsed")
+                    if p.get("entrou_em"):
+                        _e = p["entrou_em"]
+                        avisos_p_txt = f"📅 entrou em {_e[8:10]}/{_e[5:7]}/{_e[:4]}"
+                    else:
+                        avisos_p_txt = ""
                     if avisos_p:
-                        c_titulo.caption("⚠️ " + " · ".join(avisos_p))
+                        avisos_p_txt += ("  ·  " if avisos_p_txt else "") + "⚠️ " + " · ".join(avisos_p)
+                    if avisos_p_txt:
+                        c_titulo.caption(avisos_p_txt)
 
                     # text_input pra TUDO, inclusive número — achado real 03/08/2026:
                     # st.number_input nesta grade perdia o valor digitado (testado
