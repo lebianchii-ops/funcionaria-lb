@@ -134,3 +134,7 @@ recuperar qualquer estado anterior com
 zerando `produtos`, e a migracao rodando 2x). As duas protecoes que existem hoje —
 `_produtos_tocado` no app e o retry com SHA fresco nos dois lados — estao descritas em
 `referencias/REGRAS_DE_CODIGO.md` e `referencias/ABA_PRODUTOS.md`.
+
+## Aba Base: ordem e atualização (30/12/2026)
+- **Mais novos primeiro** (pedido da Bruna), pela DATA em que o produto entrou na BASE (campo `entrou_em`, enviado por `Site ML\sincronizar_editor_produtos.py`), nunca pelo número do SKU. Anterior a 05/09/2026 não tem data e vai para o fim.
+- A aba aberta não se atualiza sozinha: botão **🔄 Atualizar a lista** e horário "Lista atualizada em" (`produtos_atualizado_em`).
